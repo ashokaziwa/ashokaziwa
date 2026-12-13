@@ -6,4 +6,4 @@ don't flirt/make excessive sexual joke with me *scratch head*
 
 @ current interest: hannibal, silent hill, enneahumans and resident evil (movie and games) 
 
-I actually like many things kinda, you can ask (flexible) 
+I actually like many things kinda, you can ask (smiles) 

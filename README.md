@@ -3,7 +3,7 @@ I don't like sitting alone most of the time, so I often hopped off and only stay
 
 don't flirt/make excessive sexual joke with me *scratch head*
 
-@ current interest: hannibal, enneahumans, silent hill 2,and resident evil (movie and games) 
+@ current interest: hannibal, enneahumans, silent hill 2, dbh, and resident evil (movie and games) 
 
 I actually like many things kinda, you can ask (smiles) 
 

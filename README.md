@@ -1,4 +1,4 @@
-@ Mainly sitting alone while playing chess because I'm a loser chud 😢
+@ Mainly sitting alone while playing chess because I'm a loser chud 😢 or with courtee ^_^
 
 don't flirt/make excessive sexual joke with me *scratch head*
 

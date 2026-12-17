@@ -1,5 +1,4 @@
-@ very often with my courtee, or being alone. 
-I don't like sitting alone most of the time, so I often hopped off and only stay if you sat with me
+@ Mainly sitting alone while playing chess because I'm a loser chud 😢
 
 don't flirt/make excessive sexual joke with me *scratch head*
 
